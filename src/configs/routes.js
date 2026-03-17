@@ -1,4 +1,5 @@
 const routes = {
-  home: '/'
+  home: '/',
+  about: '/about',
 };
 export default routes;

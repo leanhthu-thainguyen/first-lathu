@@ -1,0 +1,116 @@
+.wrapper {
+  background-color: #f8f9fa;
+  padding: 2rem 4rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.company-info p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-style: italic;
+}
+
+.inline-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.subsection-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin: 1rem 0 0.5rem;
+  color: #333;
+}
+
+.link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link-list li {
+  margin-bottom: 0.5rem;
+}
+
+.link {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.link:hover {
+  color: #007bff;
+}
+
+.link.active {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.payment-methods,
+.transport-partners,
+.app-download {
+  margin-top: 1rem;
+}
+
+.payment-icons,
+.partner-icons,
+.app-links {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.payment-icon,
+.partner-icon {
+  height: 30px;
+}
+
+.app-icon {
+  height: 40px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .column {
+    min-width: 100%;
+  }
+}
